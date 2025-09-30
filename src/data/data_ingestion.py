@@ -57,7 +57,7 @@ def save_data(df: pd.DataFrame,filepath: str)-> None:
 def main():
     try:
 
-        data_filepath = "D:\MLOPS-PROJECT\DT-Water-Project\water_potability.csv"
+        data_filepath = "D:\MLOPS-PROJECT\water_potability.csv"
         params_filepath = "params.yaml"
         raw_data_path = os.path.join("data","raw")
 
