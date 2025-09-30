@@ -64,7 +64,7 @@ def save_model(model: RandomForestClassifier,filepath:str) -> None:
 def main():
     try:
         data_path= "./data/processed/train_processed.csv"
-        model_name = "model.pkl"
+        model_name = "models/model.pkl"
         params_path = "params.yaml"
 
         n_estimators = load_params(params_path)
